@@ -97,7 +97,7 @@ class MyApp extends StatelessWidget {
 + diatas adalah cara mengubah data `StatelessWidget` dengan menggunakan `parameter`
 + pada kesempatan lain, kita akan mengubah data menggunakan `state management` 
 
-# Why ?
+#### Why ?
 1. kenapa kita masih butuh `StatelessWidget` meskipun tidak dapat merubah data?
 	+ `StatelessWidget` sangat berguna untuk keadaan yang tidak membutuhkan perubahan
 	+ sekedar menampilkan informasi misalnya
